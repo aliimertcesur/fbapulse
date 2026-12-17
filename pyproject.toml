@@ -33,3 +33,9 @@ testpaths = ["tests"]
 [tool.ruff]
 line-length = 100
 target-version = "py39"
+
+[tool.setuptools.package-data]
+fbapulse = ["static/*.html"]
+
+[tool.ruff.lint]
+ignore = ["UP045"]
